@@ -73,6 +73,16 @@
 <p><i>A chronological list of my speaking engagements, from the most recent to the very beginning.</i></p>
 
 ### 🗓️ 2026
+- Empowering Web Developers with Gemini AI: Building Intelligent Experiences - DevFest Pura Vida - San José, Costa Rica - **(ES)**
+- Do Zero ao Doutorado e ao Cargo Sênior: Sendo Mulher em Tecnologia - WTR-RJ 2026 (PoP-RJ/RNP) - Rio de Janeiro - **(PT-BR)**
+- Workshop: Deploying AI Agents with ADK on GKE, Integrated with Gemini and DevOps Tools - Uberlândia - **(PT-BR)**
+- Google ADK on Kubernetes: Accelerate your AI Agents - Workshop - Ciudad de México - **(ES)**
+- Beyond Chatbots: Building Production-Ready Multi-Agent Systems with Google ADK - Workshop - Tegucigalpa, Honduras - **(ES)**
+- Temporal Optimization for Container Scheduling in Kubernetes - ETC 2026 - Berlin, Germany - PhD Work - **(EN)**
+- Supercharging DevOps with Google Antigravity and Claude AI - Santiago, Chile - **(ES)**
+- Autonomous Agents in Action: Orchestrating Gemini with Docker Compose and Docker MCP - Feira de Santana - **(PT-BR)** - https://github.com/docker/compose-for-agents
+- Add ML to your applications through simple database queries with BigQuery ML - Campo Mourão - **(PT-BR)**
+- Punk até o DevOps - Keynote - DevOpsDays Rio de Janeiro - **(PT-BR)** - https://devopsdays.org/events/2026-rio-de-janeiro/program
 - Web Summit Rio - Workshop - **(EN)** - https://rio.websummit.com/pt-br/schedule/
 - Cloud Native CDMX - Modern Network Automation with eBPF, Cilium, and Terraform in GCP - **(ES)** - https://ocgroups.dev/cncf/group/e5vgp72/event/9vuzska
 - HashiTalks Espanha - Gemini y Terraform -  **(ES)** - https://events.hashicorp.com/hashitalksespana
